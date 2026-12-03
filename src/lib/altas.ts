@@ -2,8 +2,11 @@
 import { randomBytes } from "node:crypto";
 import type { PoolClient } from "pg";
 
-const EGRESOS = ["Alimentación", "Supermercado", "Transporte", "Servicios", "Gastos fijos", "Entretenimiento", "Salud", "Compras"];
-const INGRESOS = ["Nómina", "Freelance", "Otros ingresos"];
+const EGRESOS = [
+  "Alimentación", "Supermercado", "Transporte", "Servicios", "Gastos fijos", "Entretenimiento", "Salud", "Compras",
+  "Salidas", "Viajes", "Otros gastos", "Restaurantes", "Educación", "Ropa",
+];
+const INGRESOS = ["Nómina", "Salario", "Freelance", "Otros ingresos"];
 
 export function nuevaApiKey(): string {
   return randomBytes(32).toString("hex");
