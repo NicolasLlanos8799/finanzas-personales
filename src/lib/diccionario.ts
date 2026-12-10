@@ -12,7 +12,7 @@
 export type CategoriaEgreso =
   | "Alimentación" | "Supermercado" | "Transporte" | "Servicios"
   | "Entretenimiento" | "Salud" | "Compras"
-  | "Restaurantes" | "Salidas" | "Viajes" | "Educación" | "Ropa";
+  | "Restaurantes" | "Salidas" | "Viajes" | "Educación" | "Ropa" | "Inversiones";
 
 export type CategoriaIngreso = "Nómina" | "Salario" | "Freelance" | "Otros ingresos";
 
@@ -182,6 +182,20 @@ export const MARCAS_EGRESOS: Record<CategoriaEgreso, string[]> = {
     "kappahl", "gina tricot", "farfetch", "ssense", "mytheresa", "net-a-porter", "vinted", "depop",
     "cortefiel", "pedro del hierro", "women'secret", "womensecret", "scalpers", "bimba y lola",
   ],
+  "Inversiones": [
+    // brókers y apps de inversión ("saxo" a secas no: Saxo también es una librería danesa)
+    "saxo bank", "saxotrader", "nordnet", "degiro", "trade republic", "interactive brokers", "ibkr", "etoro", "trading 212", "trading212",
+    "scalable capital", "revolut trading", "revolut invest", "lightyear", "freetrade", "robinhood", "charles schwab", "schwab",
+    "fidelity", "vanguard", "blackrock", "ishares", "swissquote", "postfinance trading", "yuh", "true wealth", "viac",
+    "myinvestor", "indexa capital", "indexa", "finizens", "openbank broker", "inbestme", "iol invertironline", "invertironline",
+    "balanz", "cocos capital", "ppi inversiones", "bull market brokers", "gbm", "gbm+", "cetesdirecto", "cetes directo", "kuspit",
+    "nutmeg", "moneyfarm", "wealthsimple", "betterment", "wealthfront", "acorns",
+    // cripto
+    "binance", "coinbase", "kraken", "bitpanda", "bitstamp", "crypto.com", "bybit", "okx", "kucoin", "bitvavo", "bit2me", "lemon cash",
+    "buenbit", "ripio", "bitso", "satoshi tango", "firi", "swissborg", "ledger", "trezor",
+    // fondos y pensión
+    "fondo de inversion", "fondo de inversión", "plan de pensiones", "pensionsopsparing", "aldersopsparing", "aktiesparekonto", "investeringskonto",
+  ],
 };
 
 /**
@@ -243,6 +257,11 @@ export const GIROS_EGRESOS: Record<CategoriaEgreso, string[]> = {
     "tøj", "toj", "zapateria", "zapatería", "zapatos", "calzado", "shoes", "schuhe",
     "sko", "sneaker*", "lenceria", "lencería", "waesche", "undertøj", "undertoj", "tianguis ropa",
     "bekleidung", "modehaus", "tienda de ropa", "ropa interior", "jeans", "camiseria", "sastreria",
+  ],
+  "Inversiones": [
+    "inversion", "inversión", "inversiones", "invest", "investment*", "investing", "investering*", "anlage", "aktie*", "acciones", "etf",
+    "broker", "bróker", "trading", "cripto*", "crypto*", "bitcoin", "btc", "ethereum", "fondo indexado", "fondos indexados", "plazo fijo",
+    "deposito a plazo", "depósito a plazo", "cetes", "bonos", "obligaciones",
   ],
 };
 

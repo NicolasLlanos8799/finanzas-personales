@@ -4,7 +4,7 @@ import type { PoolClient } from "pg";
 
 const EGRESOS = [
   "Alimentación", "Supermercado", "Transporte", "Servicios", "Gastos fijos", "Entretenimiento", "Salud", "Compras",
-  "Salidas", "Viajes", "Otros gastos", "Restaurantes", "Educación", "Ropa",
+  "Salidas", "Viajes", "Otros gastos", "Restaurantes", "Educación", "Ropa", "Inversiones",
 ];
 const INGRESOS = ["Nómina", "Salario", "Freelance", "Otros ingresos"];
 

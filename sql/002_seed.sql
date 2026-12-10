@@ -21,6 +21,7 @@ CROSS JOIN (VALUES
   ('Salud',           1500.00, FALSE),
   ('Compras',         3000.00, FALSE),
   ('Gastos fijos',       0.00, FALSE),
+  ('Inversiones',        0.00, FALSE),
   ('Por Clasificar',     0.00, TRUE)
 ) AS v(nombre, presupuesto, comodin)
 WHERE u.correo = 'nicollanos8799@gmail.com'
